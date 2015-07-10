@@ -1,0 +1,1 @@
+Roland is the third-born, youngest son of House Peasebury. He’s of average height and build, and built with a mean disposition. He has so far proven to be abrasive and overly-serious, and the small force he brought is so far untested...as is his ability to lead them.

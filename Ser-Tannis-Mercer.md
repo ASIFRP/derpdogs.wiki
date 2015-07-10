@@ -1,0 +1,1 @@
+A childhood friend of Lord Barrett, Ser Tannis is the castellan of Taloncrag. He once served as master-at-arms, until age got the better of him. His voice was the first to go: now, he is barely able to speak above a hoarse whisper.

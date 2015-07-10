@@ -1,0 +1,1 @@
+He wears a red hood all of the time because a sharp thing chopped up the back of his head something fierce. He’s a quiet, scheming man who methodically plans actions more than anything

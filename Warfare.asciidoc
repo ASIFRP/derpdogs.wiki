@@ -1,0 +1,154 @@
+"One army, a real army, united behind one leader with one purpose. Our purpose died with the Mad King." 
+-- King Robert Baratheon
+
+'''
+
+**Initiative**: In mass combat, Initiative is determined every round by the commander. It is a Warfare (Strategy test).
+
+**Players can do the following in battle**:
+
+-Be a Commander or Sub-Commander and issue orders during combat.
+
+-**Heroes** (All PC's are considered Heroes) and sub-commanders may attach themselves to a Unit, improving their Discipline by 3 & adding +1D to the unit's Fighting and Marksmanship tests. Attached players can't issue orders, and if the unit is damaged, the character is at risk for taking a bit of damage as well. 
+
+-Detach from a unit.
+
+-Renounce Command, if you are a commander or sub-commander. 
+
+-Take Command to fill the role of a missing/lost commander or sub-commander.
+
+-Rally disorganized or routed units with a Warfare check.
+
+
+Every force can have 1 Commander. Issuing commands to a separate, allied force increases the Order Difficulty by +3 or more.
+Each Commander gets an amount of Orders to issue in a round equal to their Warfare rank, and may issue orders to anyone within 10m per Warfare Rank, +5m per Bonus Die in command. 
+Commanders can issue orders within 20m of a Hero or Sub-Commander by taking a -1D to the Command test.
+
+Commanders can have as many sub commanders equal to Warfare Rank.
+Sub-Commanders get to issue 1 Order per round, and may issue orders to anyone within 10m per Warfare Rank.
+Commanders issue orders during the round, going down the line of Initiative. The commanders may only make 1 order at a time, with each next commander following the initiative order, and continues down this line until every commander and sub-commander has given an order. Repeat this process until everyone runs out of orders. You can give the same unit multiple orders each round, but the difficulty is increased by 3 for each previous order taken. 
+
+To successfully deliver the order, the character needs to make a successful Warfare check. Failure means the unit fails to follow orders correctly (or refuses), but will continue to follow any Standing Orders they've received.
+Orders in Combat:
+
+**Attack** (Order Difficulty +0. Just like in normal combat, but you order one unit to attack another. Standing orders: Once ordered to attack, the unit continues to attack adjacent enemy units each battle round if using Fighting weapons or against the closest enemy unit if using Marksmanship weapons.)
+
+**Charge** (Order Difficulty +0. Move up to sprint speed and attack. Unit takes -1D to Fighting but deals +2 base damage. Standing Orders: After charging, the unit begins to Attack normally.)
+
+**Defend** (Order Difficulty +0. Unit tests Agility and replaces their Defense with Agility for 1 battle round. Shieldmen add +1D to this roll. Standing Orders: Unit will continue to defend each round.)
+
+**Double Time!** (Order Difficulty +3. Unit can move up to twice normal rate, and make up to a 45-degree turn. Failure allows movement, but formation turns to Mob. Standing Orders: None)
+
+*Engage* (Order Difficulty +0. Unit can move up to half their movement, then use their Fighting or Marksmanship at -1D. Standing Orders: As attack.)
+
+**Fighting Withdrawal** (Order Difficulty +0. Unit can use Fighting or Marksmanship at -1D, then move half their 
+movement. Standing Orders: the unit will continue to withdraw towards their Commander.)
+
+**Move** (Order Difficulty +0. Unit can move up to their normal rate. They may also take up to a 45-degree turn. Failure allows movement, but formation turns to Mob. Standing Orders: Continue to move, following course or until Commander wishes for the unit to stop.)
+
+**Rally** (Order Difficulty +0. Rallies a routed unit to be disorganized instead. Yay. Standing Orders: None.)
+
+**Ready** (Order Difficulty +0. Delays, readying either an attack or movement until a specific condition is met. Standing Orders: Do nothing until readying conditions are met or new orders are received.)
+
+**Regroup** (Order Difficulty +0. Restores 1 damage to the unit per degree of success. Standing Orders; None.)
+
+*Reorganize* (Order Difficulty +0. Reorganizes an unorganized unit, restoring all of their Health. They still 
+suffer a +3 Discipline Difficulty and -1D to tests.
+
+*Retreat* (Order Difficulty +0. Call for an orderly retreat, moving or sprinting away in formation. Standing Orders: Continue moving away from the battle until new orders are received.)
+
+**Reverse** (Order Difficulty +0. Commands a unit to reverse its position so it points in the opposite direction. On a failed Warfare test, the unit still reverses, but its opponent retains Facing benefits until the start of the next battle round. Standing Orders: As Attack).
+
+**Sprint** (Order Difficulty +0. Commands a unit to move up to 4x speed, in a straight line. Failure allows the sprint, but automatically turns formation into Mob. Standing Orders: None) 
+
+**Wheel** (Order Difficulty +3. Commands a unit to wheel around and turn to face its flank. If not engaged in melee they may move up to half their movement. On a failed Warfare test, the unit still changes its facing, but the opponent retains its flanking bonus until the start of the next round. Standing Orders: As Attack.)
+
+
+
+Advanced Orders:
+
+**Ambush** (Order Difficulty +3. Only usable on a Concealed unit. Success lets the unit Attack and increase damage by +2 on the round. Standing Orders: As attack.)
+
+**Blitz** (Order Difficulty +6. Commanded unit moves up to twice movement speed in a straight line. It may move through enemy units if they succeed on an opposed Athletics test, and may make a Fighting attack against each and any enemy unit it passes. Each unit attacked after the first causes the blitzing unit to take –1D that remains until the end of the battle round. Standing Orders: As Attack.)
+
+**Envelop** (Order Difficulty +6. Unit envelops and merges with their foes. Attacks normally. If they attempt to retreat or disengage, unit gains one free attack. Marksmanship attacks against the unit deals damage to both. Standing Orders: Attack; if the enemy unit disengages, does nothing until new orders are received)
+
+**Force Back** (Order Difficulty +3. Unit makes Fighting against target's passive Athletics. Forces target back 1 square per degree of success.)
+
+**Hammer & Anvil** (Order Difficulty +6. Very complex order. 1 unit must already have the Ready order prior to this Order. The unit receiving the Order must be engaged with the enemy and succeed on opposed Athletics. Success drives enemy back 1/2 of their move. If this pushes them back into your Readied unit, the Readied unit may make a Fighting attack at +1D. Standing Orders: As Attack)
+
+**Pincer** (Order Difficulty +3. May split Warfare dice pool to order two nearby units to attack the same enemy unit. If order is successful, the units may each make a single attack with +1D. May only be ordered to Fighting units. Standing Orders: As Attack.)
+
+**Probing Attack** (Order Difficulty +6. Unit suffers -1D to Fighting and increases Defense by +2. Standing Orders: As Attack)
+
+**Reform** (Order Difficulty +3. Can combine two adjacent damaged units into a single healthy unit. If successful, remove the most damaged unit and remove all damage from the remaining unit.)
+
+**Sap** (Order Difficulty +3. Can order engineers to destroy fortifications. Unit must succeed on a Warfare Test (Difficulty 12), and take a -5 penalty to Defense until next battle round. Success reduces the fortification's bonus by 1 per degree of success. Standing Orders; Nothing)
+
+**Scale Walls** (Order Difficulty +3. Can order unit to make an Athletics test to climb a number of yards equal to their normal move. If the unit is armed with grappling hooks and ropes, or scaling ladders, this order does not increase the Warfare Difficulty. Standing Orders: Once the unit attempts to scale the walls, it keeps trying until it succeeds or receives new orders. If the unit encounters an enemy unit at the top of its climb, it attacks.)
+
+**Set For a Charge** (Order Difficulty +3. Can command a unit to ready against a charge. charge. If an enemy unit charges your unit that has set for a charge any time during the round, your unit may make a Fighting attack. If the attack hits, the unit deals double the weapon's damage. Cavalry do not get this bonus damage when setting for a charge.) Standing Orders; Attack)
+
+**Slash & Burn** (Order Difficulty +3. A unit under this order slashes and burns crops, torches buildings, rapes the smallfolk, and scours the lands. The lord or ruling family of the land reduces their Population and Wealth resource by 1 each time the order is given. Standing Orders: Nothing)
+
+**Split Attack** (Order Difficulty +6. The unit may divide its Fighting or Marksmanship dice to attack two or more opponents. Each attack must have at least one die. Resolve each attack separately. Standing Orders: As Attack on a single unit.)
+
+**Suppressing Fire** (Order Difficulty +3. An archer unit makes a Marksmanship test against a unit. If successful, the Difficulty to issue orders to the targeted unit increases by +3. Each additional degree of success increases the Difficulty by an additional +1. This attack deals no damage on a success, and normal damage for two degrees, with additional damage each degree thereafter. Standing Orders; As Attack.)
+
+**Trample** (Order Difficulty +3. Your cavalry unit moves at its sprint speed in a straight line. The unit may make a Fighting attack on any units in its path, and on a success, it deals an extra 5 points of damage. Each attack after the first takes –1D on the Fighting test. Standing Orders: As Attack.)
+
+
+Formation Orders:
+
+**Battle Formation** (Order Difficulty +0. Common formation in combat. No benefit, but moves slowly.)
+
+**Checkered** (Order Difficulty +0. Gains +5 Defense against Marksmanship attacks, but 3 penalty to Discipline and 
+moves slowly.
+
+**Column** (Order Difficulty +0. Suffers -1D on Fighting)
+
+**Mob** (Order Difficulty -3. What formation? -5 Defense and 3 penalty to Discipline. Routed units become Mobs automatically.)
+
+**Phalanx** (Order Difficulty +6. +5 Defense against forward and flanking Fighting attacks, -5 Defense to Marksmanship attacks, and moves slowly.)
+
+**Shield Wall** (Order Difficulty +6. +5 Defense against all forward Fighting attacks, Negates charge benefits, and any units behind this unit gains +5 to Defense from cover. Cannot move.)
+
+**Square** (Order Difficulty +6. Cannot move, but negates bonuses from flank and rear attacks.)
+
+**Tortoise Shell** (Order Difficulty +9. +5 Defense against all attacks, but cannot attack and very slow movement.)
+
+**Wedge** (Order Difficulty +3. +1D on Fight tests related to Charges; -5 Defense against Marksmanship attacks.)
+After new Orders are allocated, then Standing Orders from the previous round comes into play. Starting with the side that won initiative, the commander may pick one unit that has not acted yet nor has received orders for the round and resolve any orders that stood from the previous round. For example, a
+unit ordered to attack on the previous round but does not receive new orders on the current round would attack during this step.
+Facing:
+
+~When a unit is attacked on their side, the attacker gains +1B on the test.
+
+~When a unit is attacked from behind them, the attacker gains +1D on the test.
+
+~When a unit is surrounded, the attackers from the front gain +1B, flanks gain +1D, & rear attackers gain +2D.
+
+~When a unit is attacking enemies at their flanks, they suffer -1D on the test. When attacking enemies at their rear, they suffer -2D on the test.
+
+
+Other Useful Info
+Units capable of Long Range can shoot at targets up to 100 yards away at no penalty, and up to 200 yards at -1D.
+Units capable of Short Range can shoot at targets up to 20 yards away, and up to 30 yards at -1D.
+
+Specialty Units: Each unit is assumed to have a balanced force for units, or equipment that is of no greater consequence mechanically. But some units are just plain better at certain roles based on their armament. For 1 additional Power, you can grant a unit a Specialty (only 1 specialty can be given to a unit):
+
+
+~Lancers (Cavalry) +2 additional damage when charging vs. any footmen; +1B on Athletics tests to Blitz.
+
+
+~Pikemen (Infantry, Crusaders, Garrison, Levy, Mercenaries) gain +1B on Fighting rolls against Cavalry units.
+
+~Shieldmen (Infantry, Crusaders, Garrison, Mercenaries) gain +1 Defense.
+
+~Glaivemen/Axemen/Halberdiers (Infantry, Crusaders, Garrison, Mercenaries) gain +1 Fighting Damage.
+
+~Crossbowmen (Archers) cannot fire Long Range beyond 100m, but get 2 Piercing.
+
+~Longbowmen (Archers) do not suffer a penalty on Long Range shots beyond 100m.
+
+~Skirmishers (Cavalry, Criminals, Garrison, Infantry, Mercenaries, Raiders, Sailors) gain Short Range Marksmanship attacks.

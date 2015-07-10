@@ -1,0 +1,3 @@
+# The Wolf Clan: The First Clan
+
+The Wolves are a clan consisting of nearly all warriors, with very few wenches, a litter’s worth of children, and no slaves. The wolves are fierce fighters of various size, though their temperament is all the same. They are rigid followers of the Old Gods, and are considered to have the most hostility towards Crows and foreigners. They are reclusive and unfriendly even towards their Kuchuck kin of other tribes, and only show friendship towards the War Eagles. They are led by Teraxe, a strong and violent man renowned through the Fang Tribe and beyond for his viciousness and ferocity, both on and off the battlefield. 

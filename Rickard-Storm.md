@@ -1,0 +1,1 @@
+A broad man with a narrow face, Rickard is the bastard-born brother to Lord Gower. Rickard is broad, but with a narrow face and sharp features. He has been charged with leading the two-hundred Gower men (mostly fresh-faced lads plucked up from the reserves). Although his arrival has been declared by a raven from Lord Gower, they have yet to arrive.

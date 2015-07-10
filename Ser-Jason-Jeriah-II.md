@@ -1,0 +1,1 @@
+ Better known as Ser Jason the Juggernaut, he has the distinction of being the finest sword in House Ignus. He’s the brother of Lord Jeriah, and his dad was dumb enough to name him after his first-born
