@@ -1,0 +1,194 @@
+   So, a fight has been picked! What do?!
+**Initiative** : 
+* At the beginning of combat, everyone involved rolls an Agility (Quickness) test. 
+  * The result is a character's Initiative score for the entire fight.
+* Tactical Boost - A character can forgo the initiative roll, going last in the Initiative Order, and attempt a Warfare (Tactics) check, 
+  * Grants +1B [per success] to an ally's Initiative rolls, up to [# = Warfare] allies.
+  * A character cannot benefit from multiple tactical boosts at one time, and must instead choose which boost to be affected by. 
+
+
+-----------------------------------
+
+In a single turn, characters can make a number of Free Actions on their turn equal to [3 + Agility] and one of the following options:
+* [1 Greater Action]  
+* [2 Lesser Actions] 
+You can only make a single Attack-type action in a round. 
+
+...
+
+
+=== **Lesser** **Actions** 
+* Move: Ye shall move up to your Movement Speed. [Usually 4 yards base / -1 yard per 2 Bulk / +1 yard per 2B invested in the Run Specialty]
+* Standard Attack: Choose a valid target. Ye shall roll a Fighting or Marksmanship test, which hits if your result meets or exceeds the target's Combat Defense.
+* Targeted ATtack: Choose a valid target. Ye shall declare the area on your foe you're trying to hit. 
+  * Roll a Fighting or Marksmanship test after declaring your targeted hit location. The attack is adjusted based on the location:
+     * Head = -1D to the attack test.
+     * Body = -1 to the attack test.
+     * Front Arm or Front Leg = -1 to the attack test.
+     * Rear Arm or Rear Leg = -2 to the attack test.
+* Cautious Attack: Choose a valid target. Ye shall roll a Fighting or Marksmanship test with -1D, and gain +3 Combat Defense until the start of your next turn.
+* Knockdown: Ye shall knock your target prone with an Athletics test, contested by your target's passive Agility. 
+  * If this action is combined with a move, you gain +2 on the test result.
+* Knockout: Ye shall roll a Fighting test against your target's passive Endurance. 
+  * If successful, your target is stunned and suffers -5 to Combat Defense for 1d6 rounds. 
+  * If you succeed with two degrees or more, the target is knocked unconscious for 1 minute, +1 minute per additional degree of success.
+* Maneuver: Ye shall roll a Fighting test against your target's passive Fighting.
+  * If successful, your target is forced to suffer -1D on tests for one round. 
+  * Target can be moved 1y per degree of success in a direction of your choice. You may also move 1y per degree of success in the same direction.
+* Grab: Ye shall roll a Fighting (Brawling) test, contested by your target's Passive Fighting (Brawling) or Athletics (Strength). Success places the target in your grasp.
+  * A grabbed opponent can only attack with Brawling weapons or short blades. Grabbed opponents have a –5 penalty to Combat Defense, minimum 1.
+  * A grabbed opponent cannot move until you release them (a Free Action) or until that opponent beats you on an opposed Fighting (Brawling) test.   
+  * While grabbing a target, you may only make attacks against them with a Grab or Off-hand weapon, & can only move by making a Maneuver action.
+     If your Grab attempt succeeds by 3 or more degrees of success, you may choose to immediately attempt to pin your opponent.
+* Disarm: Choose a valid target. Ye shall roll a Fighting test against your opponent's passive Fighting. If successful, you disarm your opponent. 
+  * If successful by 1 degree, the weapon is not disarmed, but knocked aside, causing their Combat Defense to be reduced by 1d3 until their next turn.
+  * 2 degrees of success causes the weapon lands 1d6 yards away in a random direction. 
+    * For each additional degree of success beyond 2, you may alter the direction of the weapon by 1 increment, and/or range by 1 yard.
+  * If you succeed by 3 degrees or more, and have an available hand, you can choose to take the weapon in your grasp.
+          You gain +2B to disarm a target's Marksmanship weapon. You gain +1D to disarm a grabbed target, and +2D to disarm a pinned target.
+          You suffer -1D to disarm a target's two-Handed weapon. You suffer -2D to disarm a target's Defensive weapon. 
+          Reach weapons do not apply the two-handed penalty when attempting to disarm from 1 yard away, and you gain +1B on the disarm attempt.
+          
+* Aim: Ye shall choose a target within sight, and ye shall thus gain +1B to any Fighting or Marksmanship test you make against that target.
+  * Aim benefit is lost if you do not make your Fighting or Marksmanship test before the end of your next turn.
+  * Aim benefit is lost if you Aim at a different target, or make a Fighting/Marksmanship/Athletics test at a different target, before making your aimed attack.
+  * Aim benefit is lost if you suffer an Injury or Wound, drop/change weapons, become disarmed/grabbed/pinned/prone, or are forcefully moved.
+  * Cannot Aim at the same target more than once at a time.
+* Fall: Ye shall drop to the ground, becoming prone, and may move up to 1 yard in any direction. 
+  * Alternatively, you may dismount from your steed, and may either drop prone, or move up to 1 yard in any direction. 
+
+* Stand Up: Ye shall attempt to rise from a prone position. 
+  * Opponents within reach can make a Free Attack as you stand. They gain the normal bonus to their Fighting test for attacking a prone target. 
+  * Instead of a free attack, adjacent opponents may attempt to stop you from standing. They make an Athletics Test, contested by your Passive Athletics or Agility.  
+   If your Armor Rating is 6+, or Bulk is 4+, Stand Up attempts require a Greater Action. Passive Agility/Athletics are reduced by 3 when contested.
+* Guide Mount: Ye shall control your mount in combat, which allows you to do one of the following options: 
+  * Rotate up to 90° and move up to Mount's Movement Speed.
+  * Decrease or Increase the mount's Passive Movement by half. Can be increased up to double their Movement Speed.
+    * See "Ride" below, under Free Actions, for a mount's Passive Movement.
+   If a mount is Injured, or not combat trained, or otherwise Spooked, Guide Mount requires a Greater Action.
+* Assist: Ye can assist an ally with their next test. When your chosen Ally makes their test, ye shall roll the same test, but at Difficulty 0. 
+  * Each degree of your success improves the ally's test result by 1.
+  * Either the ally you're assisting, or their target, must be within 1 yard of you when they make their test. Fighting Tests must be within your weapon's Reach.
+   If your ally does not make a test by the beginning of your next turn, or if they're not within valid range to be assisted, they gain no benefit.
+
+
+=== **Greater** **Actions** 
+* Pass: You can pause to see how combat unfolds, then strike at the perfect moment. This gains +2B for the next action you take. This bonus is not cumulative.
+* Dodge: Ye may move up to half your Movement, and roll an Agility Test (Dodge/Shields). The result replaces your Combat Defense until your next turn.
+* Sprint. You can sprint, moving a distance equal to 5 x Movement Rate, -1 per point of Bulk.
+* Reckless Attack: Until the start of your next turn, you gain +1D on Fighting tests, and your Combat Defense is reduced by -5.
+  * You also suffer -1D while defending against any opposed tests, and any passive scores are reduced by -5, until your next turn.
+* Two Weapon Attack: When wielding a weapon in each hand, ye may add your off-hand weapon's Off Hand modifier to your main hand's damage roll.
+* Divided Attack: Ye shall choose multiple valid targets. Before your Fighting or Marksmanship test, divide your dice pool between the targets & roll them separately.
+   * If you are wielding a second weapon in your off-hand, except Defensive weapons, your dice pool is improved by +1D per Off-Hand bonus.
+   * Unwieldy weapons reduce your dice pool by -1D for each additional target.
+* Charge: Ye may charge a target, moving up to twice your Movement distance, & attacking with a standard attack. 
+  * The attack suffers -1D to the attack roll. If it hits, it deals deals an additional 1d6 damage.
+  * A mounted charge suffers the same penalty to the attack roll, but deals 1d6+2 damage on a hit.
+      * A combat-trained mount will willingly be led into a charge, but non-combat trained mounts requires a Difficulty 9 Animal Handling test.
+* Counterattack: Your turn immediately ends. At any point until your next round, you may...
+  * ...interrupt an opponent once they move into attack range to get a single Standard attack against them.
+  * ...interrupt an opponent already in range, after they make a Fighting or Athletics test against anyone, including yourself.
+   When wielding a Reach weapon, Attacks made with Counterattack gain +1B to their Fighting Test.
+* Set For Charge: This functions like Counterattack, but requires you to be holding a Fighting weapon. 
+  * If your target Charges, you gain +2 damage on your counterattack. 
+  * If wielding a Spear or Pole-arm, your Fighting Test is improved by +1B. This improves to +1D against charging mounted opponents.
+* Unhorse Mounted Foe: Rather than outright attack, you can try to pull a rider from his mount if armed with a Grab weapon or a pole-arm. 
+  * Make a Fighting test against your opponent’s passive Animal Handling. If Successful, you pull your foe from their mount. They land prone, adjacent to their steed. 
+  * If your attempt succeeds by 2 degrees or more, you may choose to either panic the steed (causing them to move away), or inflict base damage. 
+  * If your attempt fails, the foe may attempt a Free Attack on your sorry ass.
+* Pin: If you have a target grabbed at the start of your turn, you can pin your opponent with an opposed Athletics test. 
+  * A pinned foe counts as helpless, and a pin can be maintained by spending a Lesser Action each round, which requires no test.
+  * A pinned foe can take no actions, except to try to break the pin as a Greater Action, requiring an opposed Fighting (Brawling & Strength) test.
+  * A pinned foe escapes a pin with 2 degrees of success on the opposed test. Those succeeding with 1 degree escape the pin, but remain grabbed & prone.
+* Protect: Ye can attempt to defend an adjacent ally from incoming harm, either by blocking for them, pushing them out of harm's way, or fouling the incoming attack.
+  * When a Fighting or Marksmanship test targets your chosen Ally, you may roll a Fighting or Agility Test. Only Agility can be used against a Marksmanship test.
+    * Difficulty is equal to the attacker's Fighting skill, or the attacker's Marksmanship + 3.
+    * Each degree of success increases your ally's Combat Defense by 1.
+    * If you are wielding a Defensive weapon, success improves your ally's Combat Defense by an additional 1/2 its Defensive Bonus.
+  * If your ally is no longer within 1 yard of you when they are attacked, or if you become grabbed/pinned/prone, the Protect attempt is lost.
+  * If your ally is not attacked by the beginning of your next turn, the benefit is lost. 
+* Trample: By moving while mounted, you can substitute Fighting for Animal Handling, dealing damage equal to your horse's Athletics.
+  * Steeds with barding increase the damage dealt equal to 1/2 the armor's body rating.
+  * Every target after the first gains a cumulative +5 Combat Defense against this check.
+     If your steed is not trained for war, the difficulty is increased by 6. Failure may lead to your horse changing course, or rearing up.
+* Find Respite: You can take a quick rest to catch your breath, hydrate, or otherwise convalesce. Roll an Endurance test, Difficulty 0. 
+  * Each degree of success removes one point of damage.
+  * Special equipment can be used, usually consumed, to add +1B or +1D to the attempt. (Check in with your local septon or apothecary for options)
+* Yield: You may sacrifice your entire action to yield, placing yourself at the mercy of your foes. Most knights and other honorable opponents recognize surrender and call off their attack. Others may not. You take this risk when you surrender. 
+  * You may re-enter the conflict, but doing so is a dishonorable action. You take –1D on all Persuasion and Status tests made to interact with anyone who witnessed your treachery. This penalty remains until you improve the target’s disposition to Friendly or better.
+
+=== **Free** **Actions** 
+* Communicate: You can speak up to a dozen words, shout brief commands, or make a few short gestures. 
+     Communication can be done either during your turn, or at the beginning/end of an ally's turn.
+* Free Attacks: Free Attacks are never expected to be made during your turn, and if they are, then something fucky just happened.
+  * Free Attacks can be made whenever a target within optimal reach moves beyond 1 yard of movement, and during other circumstances when your foe is vulnerable (as described in the actions above). 
+  * The Free Attack is almost always a Fighting test, though some rare circumstances may use Marksmanship (like an arrow, nocked, drawn, and ready) 
+  * Free Attacks are made using Passive Fighting/Marksmanship, +1d6, against your opponent's Combat Defense.
+* Weapon Flourish: Doing some fancy moves with a wielded weapon can impress onlookers, and lower your opponent's nerve. (Rules TBD)
+* Ride (Passive Movement): A mount that's already been directed requires little effort to maintain course.
+  * You may spend a Free Action to continue your mount's previously moved speed, in the same direction.
+  * Limited to one per turn, and cannot be done on the same turn the Guide Mount action was taken.
+
+
+   Note: Object Interactions, due to the length of examples, have been omitted from this list. You'll find the link to them (HERE <--placeholder).
+
+
+----------------
+
+**Reach:** All weapons have various reaches. You may fight inside your reach by 1 yard, suffering -1D to your Fighting roll.
+
+
+----------------
+=== Attack Modifiers 
+
+Many things can affect your dice pool. The following list is the most commonly-seen ways:
+* Mounted fighters gain +1B when attacking people on foot.
+* Mounted fighters wielding Short Blades and weapons with the Off-Hand quality suffer -2D to all attacks.
+   If your steed is Combat-Trained and didn't move this round, Fighting attacks deal +2 damage. 
+
+* Attacking a prone target in melee gains +1B.
+* Attacking a target that has sprinted forces you to take a -1D to Fighting and Marksmanship against them.
+* Attacking from higher ground gives you +1B on attack tests.
+* Attacking a surprised opponent gives you +1D on attack tests.
+* Various location-based attacks or environmental attacks can grant other combat modifiers. Some examples:
+  * Attacking someone from behind would negate their shield bonus. 
+  * Flanking an opponent from opposite sides would grant +1B.
+  * Attacks in cramped conditions would give you -1D to attack tests and Agility tests [Short Blades & Off-Hand weapons do not have this penalty]
+  * Attacks on unsteady ground would grant (at minimum) -1D to attack tests and Athletics/Agility tests. 
+  * Marksmanship attacks in rain or strong wind grant (at minimum) -1D to the test.
+  * Marksmanship attacks targeting foes in cover/concealment, or when the shot must pass dangerously close to allies, would grant -1D to the test.
+
+
+------------------------
+
+
+**Damage**
+If the attack is a success, you deal damage! Yay! Damage dealt is based on your weapon, plus any miscellaneous modifiers (like Talents) that specifically modify damage. The damage is multiplied by the attack’s Degrees of Success, and then the target’s Armor Rating reduces that amount. What remains goes directly to Health.
+
+
+**Injuries, Wounds, and Fatigue:**
+* When you reach 0 Health remaining, you are Defeated. This may sound surprising, but, many bad things can happen at this point. 
+* Ultimately, it's up to the GM to determine the loser's fate (or more commonly, it's the victor's decision).
+
+Injuries
+* You can have a number of Injuries equal to your Endurance Rank.
+* You can take an Injury to reduce the damage from an attack by 1/2. 
+* Injuries take days to heal, and you suffer -1 to all test results per Injury. 
+
+Wounds
+* You can have a number of Wounds lower than your Endurance Rank. If your Wounds Suffered equals your Endurance Rank, you die.
+* You can take a Wound to reduce all damage from an attack. 
+* Wounds take weeks to heal, and you suffer -1D to all tests per Wound. 
+
+Fatigue
+* You can have as much Fatigue as you have Endurance ranks. 
+* By taking fatigue, you can Ignore an armor penalty, Ignore 1 Wound, Ignore all Injuries, or gain a Lesser Action. 
+* You suffer -1 to all tests results per Fatigue. You lose 1 Fatigue per 4 hours of rest.
+    You can take Fatigue at any time in combat, even when it's not your turn. 
+
+**Hit Locations**
+The location you hit your enemy can be important; from a narrative perspective to a practical one: your target could be less armored in some areas! It also can be important for things such as Wounds, where a grisly face wound and leg wound are different problems entirely.
+ * A hit's location is determined in one of two ways: 
+     * The player can declare his intended location before attacking if they first take the Aim Action, or the Targeted Attack action.
+     * The attack can determined randomly. See “Hit Location”, under the Armor section of the .pdf  (Coming soon to a github wiki near you!)
