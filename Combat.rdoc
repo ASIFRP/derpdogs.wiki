@@ -2,15 +2,26 @@
 
 
 === **Initiative** : 
-* At the beginning of combat, everyone involved rolls an Agility (Quickness) Test. 
-  * The result is a character's Initiative score, and remains the same throughout the entire fight.
-* Tactical Boost: A character can forgo the initiative roll, going last in the Initiative Order, and attempt a Warfare (Tactics) Test, 
-  * Grants +1B [per degree of success] to all ally's Initiative rolls.
-  * A character cannot benefit from multiple tactical boosts at one time, and must instead choose which boost to be affected by. 
-     Flinches & Pain
-     * A character that suffers an Injury or Fatigue during combat reduces their Initiative Count by 1, effective at the start of the next round. 
-     * A character that suffers a Wound during combat reduces their Initiative Count by 3, effective at the start of the next round. 
-     These penalties remain for the remainder of the current combat and may potentially change the order of initiative.
+At the beginning of combat, everyone involved rolls an Agility (Quickness) Test. The result is a character's Initiative score during the fight.
+* For each die a character has of Coordinate, they may reduce their result by 1 to increase an ally's result by the same amount. If they have more than 1B Coordinate, they may choose to split this benefit upon multiple people. 
+
+**Tactical** **Boost** 
+A character can forgo the initiative roll, going last in the Initiative Order, and attempt a Warfare (Tactics) Test. The Difficulty is usually Challenging (9). Add +1 to the result per Dedication die your allies possess, and add +1 per Command you possess.
+* Grants +1B per degree of success to an ally's Initiative rolls. You may divide this up between your allies if you have multiple bonus die. 
+* A character cannot benefit from multiple tactical boosts at one time, and must instead choose which boost to be affected by. 
+
+**Ties**
+If there’s a tie, compare the characters' Agility. If it's still a tie, compare bonus dice from Quickness. If it's still a tie, compare Warfare. If it's still a damn tie, compare Will. Still a tie? Compare Cunning. Still a freakin' tie?! Compare Awareness. Still?? Still a tie?? Flip a coin. 
+
+**Delaying**
+The Agility test result describes the earliest a character may act in the round. You may always wait until later in the round to act, but you cannot interrupt another character’s turn. You may only take your action after another character has completely finished their turn.
+* If you Delay at the start of combat, your Initiative result is considered 1 point below the character you choose to go after.
+
+     Flinching & Pain
+     * Each Fatigue point that exceeds a character's Endurance reduces their Initiative Count by 1, effective at the start of the next round. 
+     * Each Injury a character suffers during combat reduces their Initiative Count by 1, effective at the start of the next round. 
+     * Each Wound a character suffers during combat reduces their Initiative Count by 3, effective at the start of the next round. 
+     These penalties remain for as long as the malady exists, and may potentially change the order of initiative.
 
 -----------------------------------
 
@@ -18,7 +29,6 @@ In a single turn, characters can make a number of Free Actions on their turn equ
 * [1 Greater Action]  
 * [2 Lesser Actions] 
 You can only make a single Attack-type action in a round. Attack-type actions are any action with "Attack" in its title.
-*
 
 
 === **Lesser** **Actions**
@@ -29,17 +39,19 @@ You can only make a single Attack-type action in a round. Attack-type actions ar
 * Assist: If assisting on an attack, you must be adjacent to your ally’s opponent. For other tests, your ally must be able to clearly see and hear you and may need to be adjacent. 
   * When your chosen Ally makes their test, ye shall roll the same test, but at Difficulty 0. 
   * Each degree of your success improves the ally's test result by 1.
-     If your ally does not make a test by the beginning of your next turn, or if they're not within valid range to be assisted, they gain no benefit.
+If your ally does not make a test by the beginning of your next turn, or if they're not within valid range to be assisted when making the test, they gain no benefit.
+
+* Break Weapon: You can choose to attack the target's weapon, attempting to break it. This is handled like a standard attack, contested by the wielder's Combat Defense. Your damage is dealt to the Break difficulty of the weapon. Once a weapon is reduced to 0 Difficulty, it's broken.
+  * A weapon reduced to less than half original difficulty becomes Damaged, and its damage is reduced by 1 until repaired.
 
 * Cautious Attack: Choose a valid target. Roll a Fighting (X) or Marksmanship (X) test at -1D, and gain +3 Combat Defense until the start of your next turn.
 
 * Cheap Shot: Though deemed dishonorable, all is fair in love and war. Choose a trick to attempt and choose an adjacent target. Roll a Cunning Test, contested by the target's Combat Defense, and apply the trick's results if successful. The relevant specialty for the Cunning test is determined by the specific trick:
-  * Exploit Terrain
+  * Embarrass (Taunt) : For 1 round per degree of success, your target is intent on targeting you, and suffers -2D on all tests made against other opponents, including opposed rolls. Their Awareness does not apply to Combat Defense for the duration.
   * Eye Gouge (Brawling) : For 1 round per degree of success, target suffers -1D to all tests, and their Combat Defense is reduced by -3.
-  * Bait & Switch (Bluff) : The next Fighting or Marksmanship test made against the target gains +1D. Also deals +1 damage per degree of success.
-    * The effect ends if no attack is made towards the target by the beginning of their next turn.
-  * Human Shield (Strength): Nothing happens yet. For [Cunning] rounds, you may choose to use the target as cover against a single incoming attack from any other foe. You gain +2 Combat Defense per degree of success, and, if the attack fails to hit you, the target takes the damage.
-    * If your target is more than 1 yard away from you, the effect cannot be triggered.
+  * Bait & Switch (Bluff) : Until the beginning of their next turn, the next Fighting or Marksmanship test made against the target gains +1D, and deals +1 damage per degree of success.
+  * Human Shield (Strength): For 1 round per degree of success, whenever you are attacked from any other foe, you may spend a Free Action to use the target as cover. If your target is more than 1 yard away from you, the effect cannot be triggered. You gain +5 Combat Defense against the attack, and if the attack fails to hit you, the target takes damage.
+    * If the attack would not break your target's Combat Defense, they take damage equal to your ranks in Cunning from a glancing or halted blow.
     * Add +2D to the Cunning Test if your target is an ally or non-hostile, but is extremely dishonorable (consequences are likely, and dire)
   * Low Blow (Brawling) : Target's Movement is reduced by 2, and tests are reduced by -2D, 
   * Pocket Sand (Sleight of Hand) : Target is blinded for a number of rounds equal to the degrees of success.
@@ -55,6 +67,17 @@ You can only make a single Attack-type action in a round. Attack-type actions ar
   * Command the mount to attack. Only combat-trained mounts have this option.
   * The mount will continue to move at the direction and speed it was last commanded as a Free Action. 
 
+* Disarm: Choose a valid target. Ye shall roll a Fighting (X) test against your opponent's passive Fighting (X). Success varies: 
+  * If successful by 1 degree, the weapon is knocked aside, causing their Combat Defense to be reduced by your [Fighting] until their next turn.
+  * 2 degrees of success causes the weapon lands 1d6 yards away in a random direction. 
+  * Success by 3 degrees or more: you may break their weapon. Or, if you have a hand available, you can choose to take the weapon in your grasp.
+          You gain +1B to disarm a target's Marksmanship weapon. You gain +1D to disarm a grabbed target, and +2D to disarm a pinned target.
+          You suffer -1D to disarm a target's two-Handed weapon. You suffer -2D to disarm a target's Defensive weapon. 
+          Reach weapons do not apply the two-handed penalty when attempting to disarm from 1 yard away, and you gain +1B on the disarm attempt.
+
+* Distract: You confuse, mislead, or otherwise bewilder an opponent within 3 yards away. You may target an additional foe for each specialty die in Bluff and Taunt. Roll a Cunning (Sleight of Hand) test, contested by your opponent's Will (Logic). 
+  * Success removes the target's Awareness from their Combat Defense until the end of their next turn.
+
 * Drive : Vehicles drawn by animals work much in the same way as mounts: on your turn, the vehicle will continue to move at the direction and speed it was last commanded. Operating a vehicle requires a Lesser Action each round. When driving a vehicle, you may Rotate your mount's trajectory up to 60°, and do one of the following:
   * Command the vehicle to Move a designated amount, up to its Movement Speed.
   * Command the vehicle to move at Rushed Speed, moving up to twice its Movement Speed.
@@ -64,18 +87,10 @@ You can only make a single Attack-type action in a round. Attack-type actions ar
   * The vehicle will continue to move at the direction and speed it was last commanded as a Free Action. 
   * If the driver is slain or leaves his post, the vehicle becomes out-of-control. Other characters can assume the reins as a Greater Action, and requires an Animal Handling Test (Drive) to gain control of the vehicle and its beasts. Moving around on an out-of-control moving vehicle counts as treacherous terrain. If moving would carry a passenger out of the vehicle, he or she may take damage from the fall. 
     * A fall from a slow-moving vehicle deals 1d6–3 points of damage, while a fall from a fast-moving vehicle deals 1d6+3 points of damage.
-
-* Disarm: Choose a valid target. Ye shall roll a Fighting (X) test against your opponent's passive Fighting (X). Success varies: 
-  * If successful by 1 degree, the weapon is knocked aside, causing their Combat Defense to be reduced by your [Fighting] until their next turn.
-  * 2 degrees of success causes the weapon lands 1d6 yards away in a random direction. 
-  * Success by 3 degrees or more: you may break their weapon. Or, if you have a hand available, you can choose to take the weapon in your grasp.
-          You gain +1B to disarm a target's Marksmanship weapon. You gain +1D to disarm a grabbed target, and +2D to disarm a pinned target.
-          You suffer -1D to disarm a target's two-Handed weapon. You suffer -2D to disarm a target's Defensive weapon. 
-          Reach weapons do not apply the two-handed penalty when attempting to disarm from 1 yard away, and you gain +1B on the disarm attempt.
           
 * Fall: You drop to the ground, becoming prone, and may move up to 1 yard in any direction. Alternatively, you may dismount from a steed, and may drop prone or remain standing.
 
-* Grab: Ye shall roll a Fighting (Brawling) test, contested by your target's Combat Defense. Success deals unarmed damage and, if your test meets or exceeds your target's Passive Athletics (Strength), it places the target in your grasp.
+* Grab: Requires an open hand or weapon with the Grab quality. Roll a standard attack, using Fighting (Brawling). Success deals unarmed damage and, if your test meets or exceeds your target's Passive Athletics (Strength), it places the target in your grasp.
   * A grabbed opponent can only attack with Brawling weapons or short blades. Grabbed opponents have a –5 penalty to Combat Defense, minimum 1.
   * A grabbed opponent cannot move until you release them (a Free Action) or until that opponent beats you on an opposed Fighting (Brawling) test.   
   * While grabbing a target, you may only make attacks against them with a Grab or Off-hand weapon, & can only move by making a Maneuver action.
@@ -86,11 +101,12 @@ You can only make a single Attack-type action in a round. Attack-type actions ar
 
 * Knockout: Ye shall roll a Fighting (X) Test against your target's passive Endurance. 
   * If successful, your target is stunned and suffers -5 to Combat Defense for 1d6 rounds. 
-  * If you succeed with two degrees or more, the target is knocked unconscious for 1 minute, +1 minute per additional degree of success.
+  * If you succeed with two degrees or more, the target is knocked unconscious for 1d6 minutes.
 
 * Maneuver: Ye shall roll a Fighting test against your target's passive Fighting. Success
   * If successful, your target is forced to suffer -1D on tests for one round. 
   * Target can be moved 1y per degree of success in a direction of your choice. You may also move 1y per degree of success in the same direction.
+  * If you maneuver the target towards danger (such as an area they will fall), they are allowed an Awareness Test (Difficulty 6, +3 per degree) to notice the danger and move into a different space.
 
 * Move: Ye shall move up to your Movement Speed.  4 yards base / -1 yard per 2 Bulk / +1 yard per 2B invested in the Run Specialty]
 
@@ -106,6 +122,13 @@ You can only make a single Attack-type action in a round. Attack-type actions ar
     * Body = -1 to the attack test.
     * Near Arm or Near Leg = -1 to the attack test.
     * Far Arm or Far Leg = -2 to the attack test.
+
+* Weapon Flourish: Fancy moves with a wielded weapon can impress onlookers and demoralize your opponent. You target the closest enemies within 10 yards, targeting as many as your ranks in Status + Reputation. Roll Fighting (X) adding +1D for each specialty die you have in Intimidation. 
+  * Any opponents within reach may attempt a Free Attack on you during your Flourish, at -1D. A successful hit negates the flourish attempt.
+  * Targeted foes must contest your Flourish test with Passive Will (Courage). Reduce the Passive Will of wounded or injured targets by 5 and 2, respectively. 
+    * All demoralized targets get -1D to all tests targeting or contesting you. Lasts a number of rounds equal to your degrees of success.  
+  * All bystanders in sight may be impressed without being targeted. Each bystander contests your result with their Passive Will, -1 per rank you have in Status + Reputation + Tournaments. Your disposition with them is improved by one step per degree of success. 
+
 
 === **Greater** **Actions**
 
@@ -124,6 +147,13 @@ You can only make a single Attack-type action in a round. Attack-type actions ar
   * Unwieldy weapons reduce your dice pool by -1D for each additional target.
  
 * Dodge: You may move up to half your Movement, and roll an Agility (Dodge) Test. The result replaces your Combat Defense until your next turn.
+
+* Inspire: You may inspire your allies with renewed vigor. Choose one ally within 10 yards, +1 ally per rank of Command. Roll a Persuasion (Incite) Test at Difficulty 12. The Test is reduced to 9 if you have the highest Status among the targeted allies, and 15 if you are the lowest. Add +1D to the test if you have at least one rank of Reputation. If successful, each targeted ally may choose one of the following benefits:
+  * 1 point of damage is restored per degree of success. 
+  * 1 Fatigue is removed per degree of success. 
+  * A pool of 1 Bonus Die per degree of success, to expend on any tests during the current combat.
+  * They increase all damage they deal by 1, for 1 round per degree of success.
+      On a success, all allies may also restore 1 point of damage per rank of Dedication they have.
 
 * Reckless Attack: Until the start of your next turn, you gain +1D on Fighting tests, and your Combat Defense is reduced by -5.
   * You also suffer -1D while defending against any opposed Fighting, Athletics, or Agility tests until your next turn.
@@ -173,10 +203,15 @@ You can only make a single Attack-type action in a round. Attack-type actions ar
 * Free Attacks: Free Attacks can be made whenever a target within reach moves more than 1 yard on their turn. Other circumstances when your foe is vulnerable at the wrong time can trigger a Free Attack. 
   * A Free Attack is almost always a Fighting test, though some rare circumstances may use Marksmanship. 
   * Free Attacks are made using Passive Fighting/Marksmanship, +1d6, against your opponent's Combat Defense.
-* Weapon Flourish: Fancy moves with a wielded weapon can impress onlookers, and lower your opponent's nerve. What does it do exactly? Who Knows!
-* Passive Movement (Ride): A mount that's already been directed requires little effort to maintain course.
-  * You may spend a Free Action to continue your mount's previously moved speed, in the same direction.
+* Mounted Movement: A mount or vehicle that's already been directed requires little effort to maintain course.
+  * You may spend a Free Action to drive your vehicle or steed in the same direction and trajectory as its last command.
   * A mount cannot move more than twice its Movement Speed in a single combat round.
+* Step: You move 1 yard in a direction of your choice. Does not provoke Free Attacks. 
+  * If for any reason your movement cost is increased (such as on treacherous terrain), you may still move 1 yard but you provoke Free Attacks, 
+* Threaten: A swift flourish of your weapon, with elegance or menace, or a few scary words may test your enemy's nerve, or at least look cool. The closest eligible opponent within 5 yards is targeted. A foe can only be threatened by the character once per combat. 
+  * Roll an Athletics (Intimidate) Test, with a difficulty of 9 + [Foe's Will]. Add +1B if the character has a higher status than the target.
+  * Until the end of their next round, a Threatened target gets -1 to all Tests targeting or Contesting the character.
+  * The character may threaten a previous target an additional time after Injuring/Wounding the target, or whenever they defeat a foe's ally.
 
 Object Interactions: Object Interactions are plethora, and depending on the interaction, could be a Greater Action, Lesser Action, or Free Action. The current list of examples is very long, thus to avoid (even more) bloat, Interactions have been omitted from this list, for now.
 
