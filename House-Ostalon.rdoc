@@ -3,6 +3,7 @@
 [House Ostalon]
 * Small Minor House  
 * Holding: Raptor's Peak
+* Location: Stormlands (Red Mountains)
 * House Words: "We Chase Our Prey!"
 
 https://user-images.githubusercontent.com/130026174/230361998-7d9f93b6-51b1-4ac6-a4e6-edbb3f4d251d.png
@@ -46,8 +47,8 @@ https://user-images.githubusercontent.com/130026174/230767067-56f5d46d-55b4-4946
   * Ser William Vorn 
   * Ser Randyll Withers
 * Military Forces
-  * 100 Skilled Guerillas (The "Ghosts of Taloncrag")
+  * 100 Trained Guerillas (The "Ghosts of Taloncrag")
   * 200 Trained Garrison
-  * 200 Green Archers
-  * 200 Green Garrison
-  * 200 Mercenaries (100 "Bloodsworn Blades" + 100 Tyroshi Bowmen)        
+  * 200 Untested Archers
+  * 200 Untested Garrison
+  * 200 Trained Mercenaries (100 "Bloodsworn Blades" + 100 Tyroshi Bowmen)        
