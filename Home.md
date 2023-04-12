@@ -8,6 +8,8 @@
 
 [[House Ostalon: Surviving Stannis|House_Ostalon:_Surviving_Stannis(Campaign)]]
 
+[[By Storm & Sea|By_Storm_And_Sea(Campaign)]]
+
 ## Houses
 [[House Ostalon]]
 
